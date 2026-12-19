@@ -1,0 +1,41 @@
+{
+  "id": "001-espacio",
+  "accent": "#8b5cf6",
+  "accent2": "#ec4899",
+  "hook": {
+    "emoji": "🚀",
+    "kicker": "3 datos sobre",
+    "title": "el espacio",
+    "say": "Tres datos del espacio que te van a volar la cabeza."
+  },
+  "facts": [
+    {
+      "emoji": "🪐",
+      "headline": "Un día en Venus dura más que su año",
+      "detail": "Tarda 243 días en girar sobre sí mismo, pero solo 225 en dar la vuelta al Sol."
+    },
+    {
+      "emoji": "☀️",
+      "headline": "La luz del Sol que ves salió hace 8 minutos",
+      "detail": "Viaja a casi 300.000 km por segundo y aun así tarda unos 8 minutos y 20 segundos en llegar.",
+      "sayDetail": "Viaja a casi 300.000 kilómetros por segundo, y aun así tarda unos 8 minutos y 20 segundos en llegar."
+    },
+    {
+      "emoji": "🔇",
+      "headline": "En el espacio no se oye nada",
+      "detail": "El sonido necesita aire para viajar. En el vacío, una explosión sería totalmente silenciosa."
+    }
+  ],
+  "cta": {
+    "question": "¿Cuál no sabías?",
+    "say": "¿Cuál no sabías? Comenta y suscríbete para más."
+  },
+  "youtube": {
+    "title": "3 datos del espacio que te van a volar la cabeza 🚀 #shorts",
+    "description": "",
+    "tags": []
+  },
+  "status": "published",
+  "youtubeUrl": "https://www.youtube.com/shorts/iEMJK31aGjA",
+  "publishAt": "2026-12-18T23:50:00-05:00"
+}

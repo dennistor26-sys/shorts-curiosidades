@@ -1,0 +1,48 @@
+{
+  "id": "003-cuerpo",
+  "accent": "#f59e0b",
+  "accent2": "#ef4444",
+  "hook": {
+    "emoji": "🧠",
+    "kicker": "3 datos de",
+    "title": "tu cuerpo",
+    "say": "Tu cuerpo hace cosas que nadie te contó en el colegio."
+  },
+  "facts": [
+    {
+      "emoji": "🦴",
+      "headline": "Naces con unos 300 huesos",
+      "detail": "Muchos se van fusionando al crecer. De adulto te quedan 206."
+    },
+    {
+      "emoji": "📏",
+      "headline": "Por la mañana eres más alto",
+      "detail": "Durante el día los discos de la columna se comprimen. Puedes perder hasta un centímetro."
+    },
+    {
+      "emoji": "👂",
+      "headline": "Tu hueso más pequeño mide 3 mm",
+      "detail": "Es el estribo. Está dentro del oído y ayuda a transmitir el sonido.",
+      "sayHeadline": "Tu hueso más pequeño mide 3 milímetros."
+    }
+  ],
+  "cta": {
+    "question": "¿Lo sabías?",
+    "say": "¿Lo sabías? Comenta y suscríbete para más."
+  },
+  "youtube": {
+    "title": "3 datos de tu cuerpo que nadie te contó 🦴 #shorts",
+    "description": "¿Sabías que naces con unos 300 huesos? 🦴 Tres datos de tu cuerpo que nadie te contó en el colegio.\n\n¿Lo sabías? Escríbelo en los comentarios 👇\nSuscríbete para una curiosidad nueva cada día.\n\n#shorts #curiosidades #cuerpohumano #datoscuriosos #ciencia",
+    "tags": [
+      "curiosidades",
+      "datos curiosos",
+      "cuerpo humano",
+      "huesos",
+      "ciencia",
+      "shorts"
+    ]
+  },
+  "status": "scheduled",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=9052212&openWithPostUuid=-8613019252353515226",
+  "publishAt": "2026-12-22T12:00:00-05:00"
+}

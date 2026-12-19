@@ -1,0 +1,48 @@
+{
+  "id": "002-animales",
+  "accent": "#10b981",
+  "accent2": "#06b6d4",
+  "hook": {
+    "emoji": "🐙",
+    "kicker": "3 animales que",
+    "title": "parecen inventados",
+    "say": "Estos tres animales parecen inventados, pero son reales."
+  },
+  "facts": [
+    {
+      "emoji": "🐙",
+      "headline": "Los pulpos tienen tres corazones",
+      "detail": "Dos bombean sangre a las branquias y el tercero al resto del cuerpo. Y su sangre es azul."
+    },
+    {
+      "emoji": "🦦",
+      "headline": "Las nutrias marinas duermen de la mano",
+      "detail": "Se agarran entre ellas mientras flotan para que la corriente no las separe."
+    },
+    {
+      "emoji": "🦩",
+      "headline": "Los flamencos no nacen rosas",
+      "detail": "Nacen grises. El rosa viene de los pigmentos de las algas y los crustáceos que comen."
+    }
+  ],
+  "cta": {
+    "question": "¿Cuál te sorprendió más?",
+    "say": "¿Cuál te sorprendió más? Comenta y suscríbete para más."
+  },
+  "youtube": {
+    "title": "3 datos de animales que parecen inventados 🐙 #shorts",
+    "description": "¿Sabías que los pulpos tienen tres corazones? 🐙 Tres datos de animales que parecen inventados, pero son reales.\n\n¿Cuál te sorprendió más? Cuéntamelo en los comentarios 👇\nSuscríbete para más curiosidades.\n\n#shorts #curiosidades #animales #datoscuriosos #naturaleza",
+    "tags": [
+      "curiosidades",
+      "datos curiosos",
+      "animales",
+      "pulpo",
+      "nutrias",
+      "flamencos",
+      "shorts"
+    ]
+  },
+  "status": "scheduled",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=9052212&openWithPostUuid=-1916833694082907726",
+  "publishAt": "2026-12-21T12:00:00-05:00"
+}

@@ -1,0 +1,841 @@
+{
+  "id": "003-cuerpo",
+  "accent": "#f59e0b",
+  "accent2": "#ef4444",
+  "fps": 30,
+  "transition": 8,
+  "durationInFrames": 770,
+  "voiceVolume": 0.75,
+  "music": "generated/003-cuerpo/music.wav",
+  "scenes": [
+    {
+      "type": "hook",
+      "durationInFrames": 91,
+      "emoji": "🧠",
+      "kicker": "3 datos de",
+      "title": "tu cuerpo",
+      "voice": {
+        "src": "generated/003-cuerpo/hook.wav",
+        "from": 3,
+        "durationInFrames": 81,
+        "words": [
+          {
+            "text": "Tu",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "text": "cuerpo",
+            "start": 8,
+            "end": 18
+          },
+          {
+            "text": "hace",
+            "start": 18,
+            "end": 23
+          },
+          {
+            "text": "cosas",
+            "start": 23,
+            "end": 32
+          },
+          {
+            "text": "que",
+            "start": 32,
+            "end": 36
+          },
+          {
+            "text": "nadie",
+            "start": 36,
+            "end": 44
+          },
+          {
+            "text": "te",
+            "start": 44,
+            "end": 48
+          },
+          {
+            "text": "contó",
+            "start": 48,
+            "end": 57
+          },
+          {
+            "text": "en",
+            "start": 57,
+            "end": 60
+          },
+          {
+            "text": "el",
+            "start": 60,
+            "end": 64
+          },
+          {
+            "text": "colegio.",
+            "start": 64,
+            "end": 76
+          }
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "n": 1,
+      "durationInFrames": 187,
+      "emoji": "🦴",
+      "headline": [
+        {
+          "text": "Naces",
+          "start": 7,
+          "end": 15
+        },
+        {
+          "text": "con",
+          "start": 15,
+          "end": 20
+        },
+        {
+          "text": "unos",
+          "start": 20,
+          "end": 27
+        },
+        {
+          "text": "300",
+          "start": 27,
+          "end": 45
+        },
+        {
+          "text": "huesos",
+          "start": 45,
+          "end": 54
+        }
+      ],
+      "detail": [
+        {
+          "text": "Muchos",
+          "start": 66,
+          "end": 75
+        },
+        {
+          "text": "se",
+          "start": 75,
+          "end": 78
+        },
+        {
+          "text": "van",
+          "start": 78,
+          "end": 83
+        },
+        {
+          "text": "fusionando",
+          "start": 83,
+          "end": 98
+        },
+        {
+          "text": "al",
+          "start": 98,
+          "end": 101
+        },
+        {
+          "text": "crecer.",
+          "start": 101,
+          "end": 111
+        },
+        {
+          "text": "De",
+          "start": 118,
+          "end": 122
+        },
+        {
+          "text": "adulto",
+          "start": 122,
+          "end": 132
+        },
+        {
+          "text": "te",
+          "start": 132,
+          "end": 136
+        },
+        {
+          "text": "quedan",
+          "start": 136,
+          "end": 145
+        },
+        {
+          "text": "206.",
+          "start": 145,
+          "end": 169
+        }
+      ],
+      "detailFrom": 65,
+      "voices": [
+        {
+          "src": "generated/003-cuerpo/f1a.wav",
+          "from": 7,
+          "durationInFrames": 54,
+          "words": [
+            {
+              "text": "Naces",
+              "start": 7,
+              "end": 15
+            },
+            {
+              "text": "con",
+              "start": 15,
+              "end": 20
+            },
+            {
+              "text": "unos",
+              "start": 20,
+              "end": 27
+            },
+            {
+              "text": "300",
+              "start": 27,
+              "end": 45
+            },
+            {
+              "text": "huesos",
+              "start": 45,
+              "end": 54
+            }
+          ]
+        },
+        {
+          "src": "generated/003-cuerpo/f1b.wav",
+          "from": 65,
+          "durationInFrames": 111,
+          "words": [
+            {
+              "text": "Muchos",
+              "start": 66,
+              "end": 75
+            },
+            {
+              "text": "se",
+              "start": 75,
+              "end": 78
+            },
+            {
+              "text": "van",
+              "start": 78,
+              "end": 83
+            },
+            {
+              "text": "fusionando",
+              "start": 83,
+              "end": 98
+            },
+            {
+              "text": "al",
+              "start": 98,
+              "end": 101
+            },
+            {
+              "text": "crecer.",
+              "start": 101,
+              "end": 111
+            },
+            {
+              "text": "De",
+              "start": 118,
+              "end": 122
+            },
+            {
+              "text": "adulto",
+              "start": 122,
+              "end": 132
+            },
+            {
+              "text": "te",
+              "start": 132,
+              "end": 136
+            },
+            {
+              "text": "quedan",
+              "start": 136,
+              "end": 145
+            },
+            {
+              "text": "206.",
+              "start": 145,
+              "end": 169
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "n": 2,
+      "durationInFrames": 203,
+      "emoji": "📏",
+      "headline": [
+        {
+          "text": "Por",
+          "start": 8,
+          "end": 14
+        },
+        {
+          "text": "la",
+          "start": 14,
+          "end": 18
+        },
+        {
+          "text": "mañana",
+          "start": 18,
+          "end": 30
+        },
+        {
+          "text": "eres",
+          "start": 30,
+          "end": 37
+        },
+        {
+          "text": "más",
+          "start": 37,
+          "end": 43
+        },
+        {
+          "text": "alto",
+          "start": 43,
+          "end": 51
+        }
+      ],
+      "detail": [
+        {
+          "text": "Durante",
+          "start": 63,
+          "end": 74
+        },
+        {
+          "text": "el",
+          "start": 74,
+          "end": 77
+        },
+        {
+          "text": "día",
+          "start": 77,
+          "end": 84
+        },
+        {
+          "text": "los",
+          "start": 84,
+          "end": 89
+        },
+        {
+          "text": "discos",
+          "start": 89,
+          "end": 98
+        },
+        {
+          "text": "de",
+          "start": 98,
+          "end": 101
+        },
+        {
+          "text": "la",
+          "start": 101,
+          "end": 105
+        },
+        {
+          "text": "columna",
+          "start": 105,
+          "end": 116
+        },
+        {
+          "text": "se",
+          "start": 116,
+          "end": 119
+        },
+        {
+          "text": "comprimen.",
+          "start": 119,
+          "end": 133
+        },
+        {
+          "text": "Puedes",
+          "start": 140,
+          "end": 149
+        },
+        {
+          "text": "perder",
+          "start": 149,
+          "end": 158
+        },
+        {
+          "text": "hasta",
+          "start": 158,
+          "end": 165
+        },
+        {
+          "text": "un",
+          "start": 165,
+          "end": 168
+        },
+        {
+          "text": "centímetro.",
+          "start": 168,
+          "end": 184
+        }
+      ],
+      "detailFrom": 62,
+      "voices": [
+        {
+          "src": "generated/003-cuerpo/f2a.wav",
+          "from": 7,
+          "durationInFrames": 51,
+          "words": [
+            {
+              "text": "Por",
+              "start": 8,
+              "end": 14
+            },
+            {
+              "text": "la",
+              "start": 14,
+              "end": 18
+            },
+            {
+              "text": "mañana",
+              "start": 18,
+              "end": 30
+            },
+            {
+              "text": "eres",
+              "start": 30,
+              "end": 37
+            },
+            {
+              "text": "más",
+              "start": 37,
+              "end": 43
+            },
+            {
+              "text": "alto",
+              "start": 43,
+              "end": 51
+            }
+          ]
+        },
+        {
+          "src": "generated/003-cuerpo/f2b.wav",
+          "from": 62,
+          "durationInFrames": 130,
+          "words": [
+            {
+              "text": "Durante",
+              "start": 63,
+              "end": 74
+            },
+            {
+              "text": "el",
+              "start": 74,
+              "end": 77
+            },
+            {
+              "text": "día",
+              "start": 77,
+              "end": 84
+            },
+            {
+              "text": "los",
+              "start": 84,
+              "end": 89
+            },
+            {
+              "text": "discos",
+              "start": 89,
+              "end": 98
+            },
+            {
+              "text": "de",
+              "start": 98,
+              "end": 101
+            },
+            {
+              "text": "la",
+              "start": 101,
+              "end": 105
+            },
+            {
+              "text": "columna",
+              "start": 105,
+              "end": 116
+            },
+            {
+              "text": "se",
+              "start": 116,
+              "end": 119
+            },
+            {
+              "text": "comprimen.",
+              "start": 119,
+              "end": 133
+            },
+            {
+              "text": "Puedes",
+              "start": 140,
+              "end": 149
+            },
+            {
+              "text": "perder",
+              "start": 149,
+              "end": 158
+            },
+            {
+              "text": "hasta",
+              "start": 158,
+              "end": 165
+            },
+            {
+              "text": "un",
+              "start": 165,
+              "end": 168
+            },
+            {
+              "text": "centímetro.",
+              "start": 168,
+              "end": 184
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "n": 3,
+      "durationInFrames": 209,
+      "emoji": "👂",
+      "headline": [
+        {
+          "text": "Tu",
+          "start": 8,
+          "end": 19
+        },
+        {
+          "text": "hueso",
+          "start": 12,
+          "end": 25
+        },
+        {
+          "text": "más",
+          "start": 19,
+          "end": 37
+        },
+        {
+          "text": "pequeño",
+          "start": 25,
+          "end": 44
+        },
+        {
+          "text": "mide",
+          "start": 37,
+          "end": 52
+        },
+        {
+          "text": "3 mm",
+          "start": 44,
+          "end": 71
+        }
+      ],
+      "detail": [
+        {
+          "text": "Es",
+          "start": 83,
+          "end": 87
+        },
+        {
+          "text": "el",
+          "start": 87,
+          "end": 91
+        },
+        {
+          "text": "estribo.",
+          "start": 91,
+          "end": 105
+        },
+        {
+          "text": "Está",
+          "start": 111,
+          "end": 119
+        },
+        {
+          "text": "dentro",
+          "start": 119,
+          "end": 130
+        },
+        {
+          "text": "del",
+          "start": 130,
+          "end": 136
+        },
+        {
+          "text": "oído",
+          "start": 136,
+          "end": 144
+        },
+        {
+          "text": "y",
+          "start": 144,
+          "end": 146
+        },
+        {
+          "text": "ayuda",
+          "start": 146,
+          "end": 155
+        },
+        {
+          "text": "a",
+          "start": 155,
+          "end": 157
+        },
+        {
+          "text": "transmitir",
+          "start": 157,
+          "end": 176
+        },
+        {
+          "text": "el",
+          "start": 176,
+          "end": 180
+        },
+        {
+          "text": "sonido.",
+          "start": 180,
+          "end": 191
+        }
+      ],
+      "detailFrom": 82,
+      "voices": [
+        {
+          "src": "generated/003-cuerpo/f3a.wav",
+          "from": 7,
+          "durationInFrames": 71,
+          "words": [
+            {
+              "text": "Tu",
+              "start": 8,
+              "end": 12
+            },
+            {
+              "text": "hueso",
+              "start": 12,
+              "end": 19
+            },
+            {
+              "text": "más",
+              "start": 19,
+              "end": 25
+            },
+            {
+              "text": "pequeño",
+              "start": 25,
+              "end": 37
+            },
+            {
+              "text": "mide",
+              "start": 37,
+              "end": 44
+            },
+            {
+              "text": "3",
+              "start": 44,
+              "end": 52
+            },
+            {
+              "text": "milímetros.",
+              "start": 52,
+              "end": 71
+            }
+          ]
+        },
+        {
+          "src": "generated/003-cuerpo/f3b.wav",
+          "from": 82,
+          "durationInFrames": 116,
+          "words": [
+            {
+              "text": "Es",
+              "start": 83,
+              "end": 87
+            },
+            {
+              "text": "el",
+              "start": 87,
+              "end": 91
+            },
+            {
+              "text": "estribo.",
+              "start": 91,
+              "end": 105
+            },
+            {
+              "text": "Está",
+              "start": 111,
+              "end": 119
+            },
+            {
+              "text": "dentro",
+              "start": 119,
+              "end": 130
+            },
+            {
+              "text": "del",
+              "start": 130,
+              "end": 136
+            },
+            {
+              "text": "oído",
+              "start": 136,
+              "end": 144
+            },
+            {
+              "text": "y",
+              "start": 144,
+              "end": 146
+            },
+            {
+              "text": "ayuda",
+              "start": 146,
+              "end": 155
+            },
+            {
+              "text": "a",
+              "start": 155,
+              "end": 157
+            },
+            {
+              "text": "transmitir",
+              "start": 157,
+              "end": 176
+            },
+            {
+              "text": "el",
+              "start": 176,
+              "end": 180
+            },
+            {
+              "text": "sonido.",
+              "start": 180,
+              "end": 191
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "durationInFrames": 112,
+      "question": "¿Lo sabías?",
+      "voice": {
+        "src": "generated/003-cuerpo/cta.wav",
+        "from": 3,
+        "durationInFrames": 80,
+        "words": [
+          {
+            "text": "¿Lo",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "text": "sabías?",
+            "start": 8,
+            "end": 21
+          },
+          {
+            "text": "Comenta",
+            "start": 27,
+            "end": 41
+          },
+          {
+            "text": "y",
+            "start": 41,
+            "end": 43
+          },
+          {
+            "text": "suscríbete",
+            "start": 43,
+            "end": 63
+          },
+          {
+            "text": "para",
+            "start": 63,
+            "end": 71
+          },
+          {
+            "text": "más.",
+            "start": 71,
+            "end": 77
+          }
+        ]
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 75,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 254,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 449,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 650,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/boom.wav",
+      "from": 0,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 86,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 148,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 265,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 324,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 460,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 539,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/riser.wav",
+      "from": 634,
+      "volume": 0.25
+    },
+    {
+      "src": "generated/sfx/ding.wav",
+      "from": 678,
+      "volume": 0.45
+    }
+  ]
+}

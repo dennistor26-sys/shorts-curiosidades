@@ -1,0 +1,911 @@
+{
+  "id": "002-animales",
+  "accent": "#10b981",
+  "accent2": "#06b6d4",
+  "fps": 30,
+  "transition": 8,
+  "durationInFrames": 827,
+  "voiceVolume": 0.75,
+  "music": "generated/002-animales/music.wav",
+  "scenes": [
+    {
+      "type": "hook",
+      "durationInFrames": 98,
+      "emoji": "🐙",
+      "kicker": "3 animales que",
+      "title": "parecen inventados",
+      "voice": {
+        "src": "generated/002-animales/hook.wav",
+        "from": 3,
+        "durationInFrames": 88,
+        "words": [
+          {
+            "text": "Estos",
+            "start": 3,
+            "end": 11
+          },
+          {
+            "text": "tres",
+            "start": 11,
+            "end": 18
+          },
+          {
+            "text": "animales",
+            "start": 18,
+            "end": 31
+          },
+          {
+            "text": "parecen",
+            "start": 31,
+            "end": 42
+          },
+          {
+            "text": "inventados,",
+            "start": 42,
+            "end": 59
+          },
+          {
+            "text": "pero",
+            "start": 62,
+            "end": 69
+          },
+          {
+            "text": "son",
+            "start": 69,
+            "end": 74
+          },
+          {
+            "text": "reales.",
+            "start": 74,
+            "end": 85
+          }
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "n": 1,
+      "durationInFrames": 217,
+      "emoji": "🐙",
+      "headline": [
+        {
+          "text": "Los",
+          "start": 8,
+          "end": 13
+        },
+        {
+          "text": "pulpos",
+          "start": 13,
+          "end": 22
+        },
+        {
+          "text": "tienen",
+          "start": 22,
+          "end": 32
+        },
+        {
+          "text": "tres",
+          "start": 32,
+          "end": 38
+        },
+        {
+          "text": "corazones",
+          "start": 38,
+          "end": 52
+        }
+      ],
+      "detail": [
+        {
+          "text": "Dos",
+          "start": 66,
+          "end": 71
+        },
+        {
+          "text": "bombean",
+          "start": 71,
+          "end": 84
+        },
+        {
+          "text": "sangre",
+          "start": 84,
+          "end": 94
+        },
+        {
+          "text": "a",
+          "start": 94,
+          "end": 96
+        },
+        {
+          "text": "las",
+          "start": 96,
+          "end": 101
+        },
+        {
+          "text": "branquias",
+          "start": 101,
+          "end": 116
+        },
+        {
+          "text": "y",
+          "start": 116,
+          "end": 117
+        },
+        {
+          "text": "el",
+          "start": 117,
+          "end": 121
+        },
+        {
+          "text": "tercero",
+          "start": 121,
+          "end": 133
+        },
+        {
+          "text": "al",
+          "start": 133,
+          "end": 137
+        },
+        {
+          "text": "resto",
+          "start": 137,
+          "end": 146
+        },
+        {
+          "text": "del",
+          "start": 146,
+          "end": 151
+        },
+        {
+          "text": "cuerpo.",
+          "start": 151,
+          "end": 162
+        },
+        {
+          "text": "Y",
+          "start": 168,
+          "end": 170
+        },
+        {
+          "text": "su",
+          "start": 170,
+          "end": 174
+        },
+        {
+          "text": "sangre",
+          "start": 174,
+          "end": 186
+        },
+        {
+          "text": "es",
+          "start": 186,
+          "end": 190
+        },
+        {
+          "text": "azul.",
+          "start": 190,
+          "end": 198
+        }
+      ],
+      "detailFrom": 66,
+      "voices": [
+        {
+          "src": "generated/002-animales/f1a.wav",
+          "from": 7,
+          "durationInFrames": 55,
+          "words": [
+            {
+              "text": "Los",
+              "start": 8,
+              "end": 13
+            },
+            {
+              "text": "pulpos",
+              "start": 13,
+              "end": 22
+            },
+            {
+              "text": "tienen",
+              "start": 22,
+              "end": 32
+            },
+            {
+              "text": "tres",
+              "start": 32,
+              "end": 38
+            },
+            {
+              "text": "corazones",
+              "start": 38,
+              "end": 52
+            }
+          ]
+        },
+        {
+          "src": "generated/002-animales/f1b.wav",
+          "from": 66,
+          "durationInFrames": 140,
+          "words": [
+            {
+              "text": "Dos",
+              "start": 66,
+              "end": 71
+            },
+            {
+              "text": "bombean",
+              "start": 71,
+              "end": 84
+            },
+            {
+              "text": "sangre",
+              "start": 84,
+              "end": 94
+            },
+            {
+              "text": "a",
+              "start": 94,
+              "end": 96
+            },
+            {
+              "text": "las",
+              "start": 96,
+              "end": 101
+            },
+            {
+              "text": "branquias",
+              "start": 101,
+              "end": 116
+            },
+            {
+              "text": "y",
+              "start": 116,
+              "end": 117
+            },
+            {
+              "text": "el",
+              "start": 117,
+              "end": 121
+            },
+            {
+              "text": "tercero",
+              "start": 121,
+              "end": 133
+            },
+            {
+              "text": "al",
+              "start": 133,
+              "end": 137
+            },
+            {
+              "text": "resto",
+              "start": 137,
+              "end": 146
+            },
+            {
+              "text": "del",
+              "start": 146,
+              "end": 151
+            },
+            {
+              "text": "cuerpo.",
+              "start": 151,
+              "end": 162
+            },
+            {
+              "text": "Y",
+              "start": 168,
+              "end": 170
+            },
+            {
+              "text": "su",
+              "start": 170,
+              "end": 174
+            },
+            {
+              "text": "sangre",
+              "start": 174,
+              "end": 186
+            },
+            {
+              "text": "es",
+              "start": 186,
+              "end": 190
+            },
+            {
+              "text": "azul.",
+              "start": 190,
+              "end": 198
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "n": 2,
+      "durationInFrames": 197,
+      "emoji": "🦦",
+      "headline": [
+        {
+          "text": "Las",
+          "start": 8,
+          "end": 13
+        },
+        {
+          "text": "nutrias",
+          "start": 13,
+          "end": 27
+        },
+        {
+          "text": "marinas",
+          "start": 27,
+          "end": 39
+        },
+        {
+          "text": "duermen",
+          "start": 39,
+          "end": 51
+        },
+        {
+          "text": "de",
+          "start": 51,
+          "end": 55
+        },
+        {
+          "text": "la",
+          "start": 55,
+          "end": 58
+        },
+        {
+          "text": "mano",
+          "start": 58,
+          "end": 65
+        }
+      ],
+      "detail": [
+        {
+          "text": "Se",
+          "start": 75,
+          "end": 79
+        },
+        {
+          "text": "agarran",
+          "start": 79,
+          "end": 89
+        },
+        {
+          "text": "entre",
+          "start": 89,
+          "end": 98
+        },
+        {
+          "text": "ellas",
+          "start": 98,
+          "end": 105
+        },
+        {
+          "text": "mientras",
+          "start": 105,
+          "end": 119
+        },
+        {
+          "text": "flotan",
+          "start": 119,
+          "end": 129
+        },
+        {
+          "text": "para",
+          "start": 129,
+          "end": 136
+        },
+        {
+          "text": "que",
+          "start": 136,
+          "end": 140
+        },
+        {
+          "text": "la",
+          "start": 140,
+          "end": 143
+        },
+        {
+          "text": "corriente",
+          "start": 143,
+          "end": 159
+        },
+        {
+          "text": "no",
+          "start": 159,
+          "end": 163
+        },
+        {
+          "text": "las",
+          "start": 163,
+          "end": 168
+        },
+        {
+          "text": "separe.",
+          "start": 168,
+          "end": 178
+        }
+      ],
+      "detailFrom": 75,
+      "voices": [
+        {
+          "src": "generated/002-animales/f2a.wav",
+          "from": 7,
+          "durationInFrames": 64,
+          "words": [
+            {
+              "text": "Las",
+              "start": 8,
+              "end": 13
+            },
+            {
+              "text": "nutrias",
+              "start": 13,
+              "end": 27
+            },
+            {
+              "text": "marinas",
+              "start": 27,
+              "end": 39
+            },
+            {
+              "text": "duermen",
+              "start": 39,
+              "end": 51
+            },
+            {
+              "text": "de",
+              "start": 51,
+              "end": 55
+            },
+            {
+              "text": "la",
+              "start": 55,
+              "end": 58
+            },
+            {
+              "text": "mano",
+              "start": 58,
+              "end": 65
+            }
+          ]
+        },
+        {
+          "src": "generated/002-animales/f2b.wav",
+          "from": 75,
+          "durationInFrames": 111,
+          "words": [
+            {
+              "text": "Se",
+              "start": 75,
+              "end": 79
+            },
+            {
+              "text": "agarran",
+              "start": 79,
+              "end": 89
+            },
+            {
+              "text": "entre",
+              "start": 89,
+              "end": 98
+            },
+            {
+              "text": "ellas",
+              "start": 98,
+              "end": 105
+            },
+            {
+              "text": "mientras",
+              "start": 105,
+              "end": 119
+            },
+            {
+              "text": "flotan",
+              "start": 119,
+              "end": 129
+            },
+            {
+              "text": "para",
+              "start": 129,
+              "end": 136
+            },
+            {
+              "text": "que",
+              "start": 136,
+              "end": 140
+            },
+            {
+              "text": "la",
+              "start": 140,
+              "end": 143
+            },
+            {
+              "text": "corriente",
+              "start": 143,
+              "end": 159
+            },
+            {
+              "text": "no",
+              "start": 159,
+              "end": 163
+            },
+            {
+              "text": "las",
+              "start": 163,
+              "end": 168
+            },
+            {
+              "text": "separe.",
+              "start": 168,
+              "end": 178
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "n": 3,
+      "durationInFrames": 218,
+      "emoji": "🦩",
+      "headline": [
+        {
+          "text": "Los",
+          "start": 8,
+          "end": 14
+        },
+        {
+          "text": "flamencos",
+          "start": 14,
+          "end": 32
+        },
+        {
+          "text": "no",
+          "start": 32,
+          "end": 36
+        },
+        {
+          "text": "nacen",
+          "start": 36,
+          "end": 45
+        },
+        {
+          "text": "rosas",
+          "start": 45,
+          "end": 55
+        }
+      ],
+      "detail": [
+        {
+          "text": "Nacen",
+          "start": 66,
+          "end": 77
+        },
+        {
+          "text": "grises.",
+          "start": 77,
+          "end": 89
+        },
+        {
+          "text": "El",
+          "start": 97,
+          "end": 101
+        },
+        {
+          "text": "rosa",
+          "start": 101,
+          "end": 108
+        },
+        {
+          "text": "viene",
+          "start": 108,
+          "end": 117
+        },
+        {
+          "text": "de",
+          "start": 117,
+          "end": 121
+        },
+        {
+          "text": "los",
+          "start": 121,
+          "end": 127
+        },
+        {
+          "text": "pigmentos",
+          "start": 127,
+          "end": 143
+        },
+        {
+          "text": "de",
+          "start": 143,
+          "end": 147
+        },
+        {
+          "text": "las",
+          "start": 147,
+          "end": 152
+        },
+        {
+          "text": "algas",
+          "start": 152,
+          "end": 162
+        },
+        {
+          "text": "y",
+          "start": 162,
+          "end": 164
+        },
+        {
+          "text": "los",
+          "start": 164,
+          "end": 169
+        },
+        {
+          "text": "crustáceos",
+          "start": 169,
+          "end": 188
+        },
+        {
+          "text": "que",
+          "start": 188,
+          "end": 191
+        },
+        {
+          "text": "comen.",
+          "start": 191,
+          "end": 200
+        }
+      ],
+      "detailFrom": 66,
+      "voices": [
+        {
+          "src": "generated/002-animales/f3a.wav",
+          "from": 7,
+          "durationInFrames": 55,
+          "words": [
+            {
+              "text": "Los",
+              "start": 8,
+              "end": 14
+            },
+            {
+              "text": "flamencos",
+              "start": 14,
+              "end": 32
+            },
+            {
+              "text": "no",
+              "start": 32,
+              "end": 36
+            },
+            {
+              "text": "nacen",
+              "start": 36,
+              "end": 45
+            },
+            {
+              "text": "rosas",
+              "start": 45,
+              "end": 55
+            }
+          ]
+        },
+        {
+          "src": "generated/002-animales/f3b.wav",
+          "from": 66,
+          "durationInFrames": 141,
+          "words": [
+            {
+              "text": "Nacen",
+              "start": 66,
+              "end": 77
+            },
+            {
+              "text": "grises.",
+              "start": 77,
+              "end": 89
+            },
+            {
+              "text": "El",
+              "start": 97,
+              "end": 101
+            },
+            {
+              "text": "rosa",
+              "start": 101,
+              "end": 108
+            },
+            {
+              "text": "viene",
+              "start": 108,
+              "end": 117
+            },
+            {
+              "text": "de",
+              "start": 117,
+              "end": 121
+            },
+            {
+              "text": "los",
+              "start": 121,
+              "end": 127
+            },
+            {
+              "text": "pigmentos",
+              "start": 127,
+              "end": 143
+            },
+            {
+              "text": "de",
+              "start": 143,
+              "end": 147
+            },
+            {
+              "text": "las",
+              "start": 147,
+              "end": 152
+            },
+            {
+              "text": "algas",
+              "start": 152,
+              "end": 162
+            },
+            {
+              "text": "y",
+              "start": 162,
+              "end": 164
+            },
+            {
+              "text": "los",
+              "start": 164,
+              "end": 169
+            },
+            {
+              "text": "crustáceos",
+              "start": 169,
+              "end": 188
+            },
+            {
+              "text": "que",
+              "start": 188,
+              "end": 191
+            },
+            {
+              "text": "comen.",
+              "start": 191,
+              "end": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "durationInFrames": 129,
+      "question": "¿Cuál te sorprendió más?",
+      "voice": {
+        "src": "generated/002-animales/cta.wav",
+        "from": 3,
+        "durationInFrames": 97,
+        "words": [
+          {
+            "text": "¿Cuál",
+            "start": 4,
+            "end": 11
+          },
+          {
+            "text": "te",
+            "start": 11,
+            "end": 15
+          },
+          {
+            "text": "sorprendió",
+            "start": 15,
+            "end": 33
+          },
+          {
+            "text": "más?",
+            "start": 33,
+            "end": 38
+          },
+          {
+            "text": "Comenta",
+            "start": 43,
+            "end": 58
+          },
+          {
+            "text": "y",
+            "start": 58,
+            "end": 60
+          },
+          {
+            "text": "suscríbete",
+            "start": 60,
+            "end": 80
+          },
+          {
+            "text": "para",
+            "start": 80,
+            "end": 88
+          },
+          {
+            "text": "más.",
+            "start": 88,
+            "end": 94
+          }
+        ]
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 82,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 291,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 480,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 690,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/boom.wav",
+      "from": 0,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 93,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 156,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 302,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 374,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 491,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 554,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/riser.wav",
+      "from": 674,
+      "volume": 0.25
+    },
+    {
+      "src": "generated/sfx/ding.wav",
+      "from": 718,
+      "volume": 0.45
+    }
+  ]
+}

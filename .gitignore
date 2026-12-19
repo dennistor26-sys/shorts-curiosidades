@@ -5,3 +5,9 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Generado por scripts/setup.sh y scripts/build.py
+.venv
+.voices
+public/generated
+__pycache__

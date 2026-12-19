@@ -1,0 +1,1041 @@
+{
+  "id": "001-espacio",
+  "accent": "#8b5cf6",
+  "accent2": "#ec4899",
+  "fps": 30,
+  "transition": 8,
+  "durationInFrames": 924,
+  "voiceVolume": 0.75,
+  "music": "generated/001-espacio/music.wav",
+  "scenes": [
+    {
+      "type": "hook",
+      "durationInFrames": 84,
+      "emoji": "🚀",
+      "kicker": "3 datos sobre",
+      "title": "el espacio",
+      "voice": {
+        "src": "generated/001-espacio/hook.wav",
+        "from": 3,
+        "durationInFrames": 74,
+        "words": [
+          {
+            "text": "Tres",
+            "start": 4,
+            "end": 11
+          },
+          {
+            "text": "datos",
+            "start": 11,
+            "end": 19
+          },
+          {
+            "text": "del",
+            "start": 19,
+            "end": 24
+          },
+          {
+            "text": "espacio",
+            "start": 24,
+            "end": 36
+          },
+          {
+            "text": "que",
+            "start": 36,
+            "end": 39
+          },
+          {
+            "text": "te",
+            "start": 39,
+            "end": 42
+          },
+          {
+            "text": "van",
+            "start": 42,
+            "end": 47
+          },
+          {
+            "text": "a",
+            "start": 47,
+            "end": 49
+          },
+          {
+            "text": "volar",
+            "start": 49,
+            "end": 57
+          },
+          {
+            "text": "la",
+            "start": 57,
+            "end": 61
+          },
+          {
+            "text": "cabeza.",
+            "start": 61,
+            "end": 71
+          }
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "n": 1,
+      "durationInFrames": 252,
+      "emoji": "🪐",
+      "headline": [
+        {
+          "text": "Un",
+          "start": 8,
+          "end": 12
+        },
+        {
+          "text": "día",
+          "start": 12,
+          "end": 19
+        },
+        {
+          "text": "en",
+          "start": 19,
+          "end": 23
+        },
+        {
+          "text": "Venus",
+          "start": 23,
+          "end": 32
+        },
+        {
+          "text": "dura",
+          "start": 32,
+          "end": 40
+        },
+        {
+          "text": "más",
+          "start": 40,
+          "end": 45
+        },
+        {
+          "text": "que",
+          "start": 45,
+          "end": 49
+        },
+        {
+          "text": "su",
+          "start": 49,
+          "end": 52
+        },
+        {
+          "text": "año",
+          "start": 52,
+          "end": 58
+        }
+      ],
+      "detail": [
+        {
+          "text": "Tarda",
+          "start": 69,
+          "end": 77
+        },
+        {
+          "text": "243",
+          "start": 77,
+          "end": 115
+        },
+        {
+          "text": "días",
+          "start": 115,
+          "end": 123
+        },
+        {
+          "text": "en",
+          "start": 123,
+          "end": 126
+        },
+        {
+          "text": "girar",
+          "start": 126,
+          "end": 134
+        },
+        {
+          "text": "sobre",
+          "start": 134,
+          "end": 142
+        },
+        {
+          "text": "sí",
+          "start": 142,
+          "end": 145
+        },
+        {
+          "text": "mismo,",
+          "start": 145,
+          "end": 154
+        },
+        {
+          "text": "pero",
+          "start": 159,
+          "end": 165
+        },
+        {
+          "text": "solo",
+          "start": 165,
+          "end": 172
+        },
+        {
+          "text": "225",
+          "start": 172,
+          "end": 205
+        },
+        {
+          "text": "en",
+          "start": 205,
+          "end": 209
+        },
+        {
+          "text": "dar",
+          "start": 209,
+          "end": 213
+        },
+        {
+          "text": "la",
+          "start": 213,
+          "end": 217
+        },
+        {
+          "text": "vuelta",
+          "start": 217,
+          "end": 226
+        },
+        {
+          "text": "al",
+          "start": 226,
+          "end": 229
+        },
+        {
+          "text": "Sol.",
+          "start": 229,
+          "end": 234
+        }
+      ],
+      "detailFrom": 69,
+      "voices": [
+        {
+          "src": "generated/001-espacio/f1a.wav",
+          "from": 7,
+          "durationInFrames": 58,
+          "words": [
+            {
+              "text": "Un",
+              "start": 8,
+              "end": 12
+            },
+            {
+              "text": "día",
+              "start": 12,
+              "end": 19
+            },
+            {
+              "text": "en",
+              "start": 19,
+              "end": 23
+            },
+            {
+              "text": "Venus",
+              "start": 23,
+              "end": 32
+            },
+            {
+              "text": "dura",
+              "start": 32,
+              "end": 40
+            },
+            {
+              "text": "más",
+              "start": 40,
+              "end": 45
+            },
+            {
+              "text": "que",
+              "start": 45,
+              "end": 49
+            },
+            {
+              "text": "su",
+              "start": 49,
+              "end": 52
+            },
+            {
+              "text": "año",
+              "start": 52,
+              "end": 58
+            }
+          ]
+        },
+        {
+          "src": "generated/001-espacio/f1b.wav",
+          "from": 69,
+          "durationInFrames": 172,
+          "words": [
+            {
+              "text": "Tarda",
+              "start": 69,
+              "end": 77
+            },
+            {
+              "text": "243",
+              "start": 77,
+              "end": 115
+            },
+            {
+              "text": "días",
+              "start": 115,
+              "end": 123
+            },
+            {
+              "text": "en",
+              "start": 123,
+              "end": 126
+            },
+            {
+              "text": "girar",
+              "start": 126,
+              "end": 134
+            },
+            {
+              "text": "sobre",
+              "start": 134,
+              "end": 142
+            },
+            {
+              "text": "sí",
+              "start": 142,
+              "end": 145
+            },
+            {
+              "text": "mismo,",
+              "start": 145,
+              "end": 154
+            },
+            {
+              "text": "pero",
+              "start": 159,
+              "end": 165
+            },
+            {
+              "text": "solo",
+              "start": 165,
+              "end": 172
+            },
+            {
+              "text": "225",
+              "start": 172,
+              "end": 205
+            },
+            {
+              "text": "en",
+              "start": 205,
+              "end": 209
+            },
+            {
+              "text": "dar",
+              "start": 209,
+              "end": 213
+            },
+            {
+              "text": "la",
+              "start": 213,
+              "end": 217
+            },
+            {
+              "text": "vuelta",
+              "start": 217,
+              "end": 226
+            },
+            {
+              "text": "al",
+              "start": 226,
+              "end": 229
+            },
+            {
+              "text": "Sol.",
+              "start": 229,
+              "end": 234
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "n": 2,
+      "durationInFrames": 264,
+      "emoji": "☀️",
+      "headline": [
+        {
+          "text": "La",
+          "start": 9,
+          "end": 12
+        },
+        {
+          "text": "luz",
+          "start": 12,
+          "end": 17
+        },
+        {
+          "text": "del",
+          "start": 17,
+          "end": 21
+        },
+        {
+          "text": "Sol",
+          "start": 21,
+          "end": 26
+        },
+        {
+          "text": "que",
+          "start": 26,
+          "end": 29
+        },
+        {
+          "text": "ves",
+          "start": 29,
+          "end": 34
+        },
+        {
+          "text": "salió",
+          "start": 34,
+          "end": 42
+        },
+        {
+          "text": "hace",
+          "start": 42,
+          "end": 47
+        },
+        {
+          "text": "8",
+          "start": 47,
+          "end": 53
+        },
+        {
+          "text": "minutos",
+          "start": 53,
+          "end": 65
+        }
+      ],
+      "detail": [
+        {
+          "text": "Viaja",
+          "start": 80,
+          "end": 88
+        },
+        {
+          "text": "a",
+          "start": 88,
+          "end": 90
+        },
+        {
+          "text": "casi",
+          "start": 90,
+          "end": 97
+        },
+        {
+          "text": "300.000",
+          "start": 97,
+          "end": 120
+        },
+        {
+          "text": "km",
+          "start": 120,
+          "end": 137
+        },
+        {
+          "text": "por",
+          "start": 137,
+          "end": 142
+        },
+        {
+          "text": "segundo",
+          "start": 142,
+          "end": 154
+        },
+        {
+          "text": "y",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "text": "aun",
+          "start": 165,
+          "end": 170
+        },
+        {
+          "text": "así",
+          "start": 170,
+          "end": 175
+        },
+        {
+          "text": "tarda",
+          "start": 175,
+          "end": 184
+        },
+        {
+          "text": "unos",
+          "start": 184,
+          "end": 190
+        },
+        {
+          "text": "8",
+          "start": 190,
+          "end": 197
+        },
+        {
+          "text": "minutos",
+          "start": 197,
+          "end": 209
+        },
+        {
+          "text": "y",
+          "start": 209,
+          "end": 211
+        },
+        {
+          "text": "20",
+          "start": 211,
+          "end": 221
+        },
+        {
+          "text": "segundos",
+          "start": 221,
+          "end": 235
+        },
+        {
+          "text": "en",
+          "start": 235,
+          "end": 238
+        },
+        {
+          "text": "llegar.",
+          "start": 238,
+          "end": 247
+        }
+      ],
+      "detailFrom": 79,
+      "voices": [
+        {
+          "src": "generated/001-espacio/f2a.wav",
+          "from": 7,
+          "durationInFrames": 68,
+          "words": [
+            {
+              "text": "La",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "text": "luz",
+              "start": 12,
+              "end": 17
+            },
+            {
+              "text": "del",
+              "start": 17,
+              "end": 21
+            },
+            {
+              "text": "Sol",
+              "start": 21,
+              "end": 26
+            },
+            {
+              "text": "que",
+              "start": 26,
+              "end": 29
+            },
+            {
+              "text": "ves",
+              "start": 29,
+              "end": 34
+            },
+            {
+              "text": "salió",
+              "start": 34,
+              "end": 42
+            },
+            {
+              "text": "hace",
+              "start": 42,
+              "end": 47
+            },
+            {
+              "text": "8",
+              "start": 47,
+              "end": 53
+            },
+            {
+              "text": "minutos",
+              "start": 53,
+              "end": 65
+            }
+          ]
+        },
+        {
+          "src": "generated/001-espacio/f2b.wav",
+          "from": 79,
+          "durationInFrames": 174,
+          "words": [
+            {
+              "text": "Viaja",
+              "start": 80,
+              "end": 88
+            },
+            {
+              "text": "a",
+              "start": 88,
+              "end": 90
+            },
+            {
+              "text": "casi",
+              "start": 90,
+              "end": 97
+            },
+            {
+              "text": "300.000",
+              "start": 97,
+              "end": 120
+            },
+            {
+              "text": "kilómetros",
+              "start": 120,
+              "end": 137
+            },
+            {
+              "text": "por",
+              "start": 137,
+              "end": 142
+            },
+            {
+              "text": "segundo,",
+              "start": 142,
+              "end": 154
+            },
+            {
+              "text": "y",
+              "start": 163,
+              "end": 165
+            },
+            {
+              "text": "aun",
+              "start": 165,
+              "end": 170
+            },
+            {
+              "text": "así",
+              "start": 170,
+              "end": 175
+            },
+            {
+              "text": "tarda",
+              "start": 175,
+              "end": 184
+            },
+            {
+              "text": "unos",
+              "start": 184,
+              "end": 190
+            },
+            {
+              "text": "8",
+              "start": 190,
+              "end": 197
+            },
+            {
+              "text": "minutos",
+              "start": 197,
+              "end": 209
+            },
+            {
+              "text": "y",
+              "start": 209,
+              "end": 211
+            },
+            {
+              "text": "20",
+              "start": 211,
+              "end": 221
+            },
+            {
+              "text": "segundos",
+              "start": 221,
+              "end": 235
+            },
+            {
+              "text": "en",
+              "start": 235,
+              "end": 238
+            },
+            {
+              "text": "llegar.",
+              "start": 238,
+              "end": 247
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "n": 3,
+      "durationInFrames": 236,
+      "emoji": "🔇",
+      "headline": [
+        {
+          "text": "En",
+          "start": 8,
+          "end": 12
+        },
+        {
+          "text": "el",
+          "start": 12,
+          "end": 16
+        },
+        {
+          "text": "espacio",
+          "start": 16,
+          "end": 30
+        },
+        {
+          "text": "no",
+          "start": 30,
+          "end": 34
+        },
+        {
+          "text": "se",
+          "start": 34,
+          "end": 38
+        },
+        {
+          "text": "oye",
+          "start": 38,
+          "end": 45
+        },
+        {
+          "text": "nada",
+          "start": 45,
+          "end": 53
+        }
+      ],
+      "detail": [
+        {
+          "text": "El",
+          "start": 63,
+          "end": 67
+        },
+        {
+          "text": "sonido",
+          "start": 67,
+          "end": 78
+        },
+        {
+          "text": "necesita",
+          "start": 78,
+          "end": 92
+        },
+        {
+          "text": "aire",
+          "start": 92,
+          "end": 99
+        },
+        {
+          "text": "para",
+          "start": 99,
+          "end": 106
+        },
+        {
+          "text": "viajar.",
+          "start": 106,
+          "end": 117
+        },
+        {
+          "text": "En",
+          "start": 124,
+          "end": 128
+        },
+        {
+          "text": "el",
+          "start": 128,
+          "end": 132
+        },
+        {
+          "text": "vacío,",
+          "start": 132,
+          "end": 143
+        },
+        {
+          "text": "una",
+          "start": 147,
+          "end": 152
+        },
+        {
+          "text": "explosión",
+          "start": 152,
+          "end": 170
+        },
+        {
+          "text": "sería",
+          "start": 170,
+          "end": 180
+        },
+        {
+          "text": "totalmente",
+          "start": 180,
+          "end": 198
+        },
+        {
+          "text": "silenciosa.",
+          "start": 198,
+          "end": 215
+        }
+      ],
+      "detailFrom": 62,
+      "voices": [
+        {
+          "src": "generated/001-espacio/f3a.wav",
+          "from": 7,
+          "durationInFrames": 51,
+          "words": [
+            {
+              "text": "En",
+              "start": 8,
+              "end": 12
+            },
+            {
+              "text": "el",
+              "start": 12,
+              "end": 16
+            },
+            {
+              "text": "espacio",
+              "start": 16,
+              "end": 30
+            },
+            {
+              "text": "no",
+              "start": 30,
+              "end": 34
+            },
+            {
+              "text": "se",
+              "start": 34,
+              "end": 38
+            },
+            {
+              "text": "oye",
+              "start": 38,
+              "end": 45
+            },
+            {
+              "text": "nada",
+              "start": 45,
+              "end": 53
+            }
+          ]
+        },
+        {
+          "src": "generated/001-espacio/f3b.wav",
+          "from": 62,
+          "durationInFrames": 163,
+          "words": [
+            {
+              "text": "El",
+              "start": 63,
+              "end": 67
+            },
+            {
+              "text": "sonido",
+              "start": 67,
+              "end": 78
+            },
+            {
+              "text": "necesita",
+              "start": 78,
+              "end": 92
+            },
+            {
+              "text": "aire",
+              "start": 92,
+              "end": 99
+            },
+            {
+              "text": "para",
+              "start": 99,
+              "end": 106
+            },
+            {
+              "text": "viajar.",
+              "start": 106,
+              "end": 117
+            },
+            {
+              "text": "En",
+              "start": 124,
+              "end": 128
+            },
+            {
+              "text": "el",
+              "start": 128,
+              "end": 132
+            },
+            {
+              "text": "vacío,",
+              "start": 132,
+              "end": 143
+            },
+            {
+              "text": "una",
+              "start": 147,
+              "end": 152
+            },
+            {
+              "text": "explosión",
+              "start": 152,
+              "end": 170
+            },
+            {
+              "text": "sería",
+              "start": 170,
+              "end": 180
+            },
+            {
+              "text": "totalmente",
+              "start": 180,
+              "end": 198
+            },
+            {
+              "text": "silenciosa.",
+              "start": 198,
+              "end": 215
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "durationInFrames": 120,
+      "question": "¿Cuál no sabías?",
+      "voice": {
+        "src": "generated/001-espacio/cta.wav",
+        "from": 3,
+        "durationInFrames": 88,
+        "words": [
+          {
+            "text": "¿Cuál",
+            "start": 4,
+            "end": 11
+          },
+          {
+            "text": "no",
+            "start": 11,
+            "end": 15
+          },
+          {
+            "text": "sabías?",
+            "start": 15,
+            "end": 28
+          },
+          {
+            "text": "Comenta",
+            "start": 35,
+            "end": 49
+          },
+          {
+            "text": "y",
+            "start": 49,
+            "end": 51
+          },
+          {
+            "text": "suscríbete",
+            "start": 51,
+            "end": 71
+          },
+          {
+            "text": "para",
+            "start": 71,
+            "end": 78
+          },
+          {
+            "text": "más.",
+            "start": 78,
+            "end": 84
+          }
+        ]
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 68,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 312,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 568,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/whoosh.wav",
+      "from": 796,
+      "volume": 0.35
+    },
+    {
+      "src": "generated/sfx/boom.wav",
+      "from": 0,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 79,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 145,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 323,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 399,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 579,
+      "volume": 0.5
+    },
+    {
+      "src": "generated/sfx/pop.wav",
+      "from": 638,
+      "volume": 0.3
+    },
+    {
+      "src": "generated/sfx/riser.wav",
+      "from": 780,
+      "volume": 0.25
+    },
+    {
+      "src": "generated/sfx/ding.wav",
+      "from": 824,
+      "volume": 0.45
+    }
+  ]
+}
