@@ -1,0 +1,871 @@
+{
+ "id": "005-records",
+ "accent": "#f97316",
+ "accent2": "#facc15",
+ "fps": 30,
+ "transition": 8,
+ "durationInFrames": 863,
+ "voiceVolume": 0.75,
+ "music": "generated/005-records/music.wav",
+ "scenes": [
+  {
+   "type": "hook",
+   "durationInFrames": 96,
+   "emoji": "🏆",
+   "kicker": "3 récords",
+   "title": "de la naturaleza",
+   "voice": {
+    "src": "generated/005-records/hook.wav",
+    "from": 3,
+    "durationInFrames": 86,
+    "words": [
+     {
+      "text": "Tres",
+      "start": 4,
+      "end": 11
+     },
+     {
+      "text": "récords",
+      "start": 11,
+      "end": 23
+     },
+     {
+      "text": "de",
+      "start": 23,
+      "end": 27
+     },
+     {
+      "text": "la",
+      "start": 27,
+      "end": 31
+     },
+     {
+      "text": "naturaleza",
+      "start": 31,
+      "end": 49
+     },
+     {
+      "text": "que",
+      "start": 49,
+      "end": 52
+     },
+     {
+      "text": "parecen",
+      "start": 52,
+      "end": 65
+     },
+     {
+      "text": "imposibles.",
+      "start": 65,
+      "end": 83
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "n": 1,
+   "durationInFrames": 237,
+   "emoji": "🦅",
+   "headline": [
+    {
+     "text": "El",
+     "start": 9,
+     "end": 21
+    },
+    {
+     "text": "halcón",
+     "start": 12,
+     "end": 37
+    },
+    {
+     "text": "peregrino",
+     "start": 21,
+     "end": 47
+    },
+    {
+     "text": "supera",
+     "start": 37,
+     "end": 72
+    },
+    {
+     "text": "los",
+     "start": 52,
+     "end": 89
+    },
+    {
+     "text": "300",
+     "start": 72,
+     "end": 95
+    },
+    {
+     "text": "km/h",
+     "start": 89,
+     "end": 100
+    }
+   ],
+   "detail": [
+    {
+     "text": "Lo",
+     "start": 112,
+     "end": 115
+    },
+    {
+     "text": "consigue",
+     "start": 115,
+     "end": 128
+    },
+    {
+     "text": "en",
+     "start": 128,
+     "end": 132
+    },
+    {
+     "text": "picado",
+     "start": 132,
+     "end": 143
+    },
+    {
+     "text": "al",
+     "start": 143,
+     "end": 146
+    },
+    {
+     "text": "cazar.",
+     "start": 146,
+     "end": 155
+    },
+    {
+     "text": "Es",
+     "start": 162,
+     "end": 166
+    },
+    {
+     "text": "el",
+     "start": 166,
+     "end": 171
+    },
+    {
+     "text": "animal",
+     "start": 171,
+     "end": 183
+    },
+    {
+     "text": "más",
+     "start": 183,
+     "end": 189
+    },
+    {
+     "text": "rápido",
+     "start": 189,
+     "end": 201
+    },
+    {
+     "text": "del",
+     "start": 201,
+     "end": 208
+    },
+    {
+     "text": "planeta.",
+     "start": 208,
+     "end": 222
+    }
+   ],
+   "detailFrom": 111,
+   "voices": [
+    {
+     "src": "generated/005-records/f1a.wav",
+     "from": 7,
+     "durationInFrames": 100,
+     "words": [
+      {
+       "text": "El",
+       "start": 9,
+       "end": 12
+      },
+      {
+       "text": "halcón",
+       "start": 12,
+       "end": 21
+      },
+      {
+       "text": "peregrino",
+       "start": 21,
+       "end": 37
+      },
+      {
+       "text": "supera",
+       "start": 37,
+       "end": 47
+      },
+      {
+       "text": "los",
+       "start": 47,
+       "end": 52
+      },
+      {
+       "text": "300",
+       "start": 52,
+       "end": 72
+      },
+      {
+       "text": "kilómetros",
+       "start": 72,
+       "end": 89
+      },
+      {
+       "text": "por",
+       "start": 89,
+       "end": 95
+      },
+      {
+       "text": "hora.",
+       "start": 95,
+       "end": 100
+      }
+     ]
+    },
+    {
+     "src": "generated/005-records/f1b.wav",
+     "from": 111,
+     "durationInFrames": 115,
+     "words": [
+      {
+       "text": "Lo",
+       "start": 112,
+       "end": 115
+      },
+      {
+       "text": "consigue",
+       "start": 115,
+       "end": 128
+      },
+      {
+       "text": "en",
+       "start": 128,
+       "end": 132
+      },
+      {
+       "text": "picado",
+       "start": 132,
+       "end": 143
+      },
+      {
+       "text": "al",
+       "start": 143,
+       "end": 146
+      },
+      {
+       "text": "cazar.",
+       "start": 146,
+       "end": 155
+      },
+      {
+       "text": "Es",
+       "start": 162,
+       "end": 166
+      },
+      {
+       "text": "el",
+       "start": 166,
+       "end": 171
+      },
+      {
+       "text": "animal",
+       "start": 171,
+       "end": 183
+      },
+      {
+       "text": "más",
+       "start": 183,
+       "end": 189
+      },
+      {
+       "text": "rápido",
+       "start": 189,
+       "end": 201
+      },
+      {
+       "text": "del",
+       "start": 201,
+       "end": 208
+      },
+      {
+       "text": "planeta.",
+       "start": 208,
+       "end": 222
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "n": 2,
+   "durationInFrames": 191,
+   "emoji": "🐆",
+   "headline": [
+    {
+     "text": "El",
+     "start": 8,
+     "end": 24
+    },
+    {
+     "text": "guepardo",
+     "start": 12,
+     "end": 31
+    },
+    {
+     "text": "pasa",
+     "start": 24,
+     "end": 35
+    },
+    {
+     "text": "de",
+     "start": 31,
+     "end": 47
+    },
+    {
+     "text": "los",
+     "start": 40,
+     "end": 65
+    },
+    {
+     "text": "100",
+     "start": 47,
+     "end": 70
+    },
+    {
+     "text": "km/h",
+     "start": 65,
+     "end": 75
+    }
+   ],
+   "detail": [
+    {
+     "text": "Pero",
+     "start": 85,
+     "end": 91
+    },
+    {
+     "text": "solo",
+     "start": 91,
+     "end": 98
+    },
+    {
+     "text": "aguanta",
+     "start": 98,
+     "end": 109
+    },
+    {
+     "text": "esa",
+     "start": 109,
+     "end": 113
+    },
+    {
+     "text": "velocidad",
+     "start": 113,
+     "end": 128
+    },
+    {
+     "text": "unos",
+     "start": 128,
+     "end": 134
+    },
+    {
+     "text": "segundos",
+     "start": 134,
+     "end": 147
+    },
+    {
+     "text": "antes",
+     "start": 147,
+     "end": 155
+    },
+    {
+     "text": "de",
+     "start": 155,
+     "end": 158
+    },
+    {
+     "text": "agotarse.",
+     "start": 158,
+     "end": 171
+    }
+   ],
+   "detailFrom": 85,
+   "voices": [
+    {
+     "src": "generated/005-records/f2a.wav",
+     "from": 7,
+     "durationInFrames": 74,
+     "words": [
+      {
+       "text": "El",
+       "start": 8,
+       "end": 12
+      },
+      {
+       "text": "guepardo",
+       "start": 12,
+       "end": 24
+      },
+      {
+       "text": "pasa",
+       "start": 24,
+       "end": 31
+      },
+      {
+       "text": "de",
+       "start": 31,
+       "end": 35
+      },
+      {
+       "text": "los",
+       "start": 35,
+       "end": 40
+      },
+      {
+       "text": "100",
+       "start": 40,
+       "end": 47
+      },
+      {
+       "text": "kilómetros",
+       "start": 47,
+       "end": 65
+      },
+      {
+       "text": "por",
+       "start": 65,
+       "end": 70
+      },
+      {
+       "text": "hora.",
+       "start": 70,
+       "end": 75
+      }
+     ]
+    },
+    {
+     "src": "generated/005-records/f2b.wav",
+     "from": 85,
+     "durationInFrames": 95,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 85,
+       "end": 91
+      },
+      {
+       "text": "solo",
+       "start": 91,
+       "end": 98
+      },
+      {
+       "text": "aguanta",
+       "start": 98,
+       "end": 109
+      },
+      {
+       "text": "esa",
+       "start": 109,
+       "end": 113
+      },
+      {
+       "text": "velocidad",
+       "start": 113,
+       "end": 128
+      },
+      {
+       "text": "unos",
+       "start": 128,
+       "end": 134
+      },
+      {
+       "text": "segundos",
+       "start": 134,
+       "end": 147
+      },
+      {
+       "text": "antes",
+       "start": 147,
+       "end": 155
+      },
+      {
+       "text": "de",
+       "start": 155,
+       "end": 158
+      },
+      {
+       "text": "agotarse.",
+       "start": 158,
+       "end": 171
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "n": 3,
+   "durationInFrames": 247,
+   "emoji": "🌲",
+   "headline": [
+    {
+     "text": "El",
+     "start": 8,
+     "end": 12
+    },
+    {
+     "text": "árbol",
+     "start": 12,
+     "end": 21
+    },
+    {
+     "text": "más",
+     "start": 21,
+     "end": 26
+    },
+    {
+     "text": "alto",
+     "start": 26,
+     "end": 34
+    },
+    {
+     "text": "mide",
+     "start": 34,
+     "end": 41
+    },
+    {
+     "text": "unos",
+     "start": 41,
+     "end": 48
+    },
+    {
+     "text": "116",
+     "start": 48,
+     "end": 76
+    },
+    {
+     "text": "metros",
+     "start": 76,
+     "end": 87
+    }
+   ],
+   "detail": [
+    {
+     "text": "Es",
+     "start": 102,
+     "end": 105
+    },
+    {
+     "text": "una",
+     "start": 105,
+     "end": 110
+    },
+    {
+     "text": "secuoya",
+     "start": 110,
+     "end": 121
+    },
+    {
+     "text": "roja",
+     "start": 121,
+     "end": 128
+    },
+    {
+     "text": "de",
+     "start": 128,
+     "end": 131
+    },
+    {
+     "text": "California",
+     "start": 131,
+     "end": 148
+    },
+    {
+     "text": "llamada",
+     "start": 148,
+     "end": 158
+    },
+    {
+     "text": "Hyperion.",
+     "start": 158,
+     "end": 169
+    },
+    {
+     "text": "Su",
+     "start": 177,
+     "end": 180
+    },
+    {
+     "text": "ubicación",
+     "start": 180,
+     "end": 198
+    },
+    {
+     "text": "exacta",
+     "start": 198,
+     "end": 212
+    },
+    {
+     "text": "es",
+     "start": 212,
+     "end": 215
+    },
+    {
+     "text": "secreta.",
+     "start": 215,
+     "end": 229
+    }
+   ],
+   "detailFrom": 100,
+   "voices": [
+    {
+     "src": "generated/005-records/f3a.wav",
+     "from": 7,
+     "durationInFrames": 89,
+     "words": [
+      {
+       "text": "El",
+       "start": 8,
+       "end": 12
+      },
+      {
+       "text": "árbol",
+       "start": 12,
+       "end": 21
+      },
+      {
+       "text": "más",
+       "start": 21,
+       "end": 26
+      },
+      {
+       "text": "alto",
+       "start": 26,
+       "end": 34
+      },
+      {
+       "text": "mide",
+       "start": 34,
+       "end": 41
+      },
+      {
+       "text": "unos",
+       "start": 41,
+       "end": 48
+      },
+      {
+       "text": "116",
+       "start": 48,
+       "end": 76
+      },
+      {
+       "text": "metros",
+       "start": 76,
+       "end": 87
+      }
+     ]
+    },
+    {
+     "src": "generated/005-records/f3b.wav",
+     "from": 100,
+     "durationInFrames": 136,
+     "words": [
+      {
+       "text": "Es",
+       "start": 102,
+       "end": 105
+      },
+      {
+       "text": "una",
+       "start": 105,
+       "end": 110
+      },
+      {
+       "text": "secuoya",
+       "start": 110,
+       "end": 121
+      },
+      {
+       "text": "roja",
+       "start": 121,
+       "end": 128
+      },
+      {
+       "text": "de",
+       "start": 128,
+       "end": 131
+      },
+      {
+       "text": "California",
+       "start": 131,
+       "end": 148
+      },
+      {
+       "text": "llamada",
+       "start": 148,
+       "end": 158
+      },
+      {
+       "text": "Hyperion.",
+       "start": 158,
+       "end": 169
+      },
+      {
+       "text": "Su",
+       "start": 177,
+       "end": 180
+      },
+      {
+       "text": "ubicación",
+       "start": 180,
+       "end": 198
+      },
+      {
+       "text": "exacta",
+       "start": 198,
+       "end": 212
+      },
+      {
+       "text": "es",
+       "start": 212,
+       "end": 215
+      },
+      {
+       "text": "secreta.",
+       "start": 215,
+       "end": 229
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "durationInFrames": 124,
+   "question": "¿Cuál te impresionó más?",
+   "voice": {
+    "src": "generated/005-records/cta.wav",
+    "from": 3,
+    "durationInFrames": 92,
+    "words": [
+     {
+      "text": "¿Cuál",
+      "start": 4,
+      "end": 10
+     },
+     {
+      "text": "te",
+      "start": 10,
+      "end": 13
+     },
+     {
+      "text": "impresionó",
+      "start": 13,
+      "end": 28
+     },
+     {
+      "text": "más?",
+      "start": 28,
+      "end": 33
+     },
+     {
+      "text": "Comenta",
+      "start": 40,
+      "end": 54
+     },
+     {
+      "text": "y",
+      "start": 54,
+      "end": 56
+     },
+     {
+      "text": "suscríbete",
+      "start": 56,
+      "end": 75
+     },
+     {
+      "text": "para",
+      "start": 75,
+      "end": 83
+     },
+     {
+      "text": "más.",
+      "start": 83,
+      "end": 89
+     }
+    ]
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "src": "generated/sfx/whoosh.wav",
+   "from": 80,
+   "volume": 0.35
+  },
+  {
+   "src": "generated/sfx/whoosh.wav",
+   "from": 309,
+   "volume": 0.35
+  },
+  {
+   "src": "generated/sfx/whoosh.wav",
+   "from": 492,
+   "volume": 0.35
+  },
+  {
+   "src": "generated/sfx/whoosh.wav",
+   "from": 731,
+   "volume": 0.35
+  },
+  {
+   "src": "generated/sfx/boom.wav",
+   "from": 0,
+   "volume": 0.5
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 91,
+   "volume": 0.5
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 199,
+   "volume": 0.3
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 320,
+   "volume": 0.5
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 402,
+   "volume": 0.3
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 503,
+   "volume": 0.5
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 600,
+   "volume": 0.3
+  },
+  {
+   "src": "generated/sfx/riser.wav",
+   "from": 715,
+   "volume": 0.25
+  },
+  {
+   "src": "generated/sfx/ding.wav",
+   "from": 759,
+   "volume": 0.45
+  }
+ ]
+}

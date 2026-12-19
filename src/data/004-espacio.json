@@ -1,0 +1,846 @@
+{
+ "id": "004-espacio",
+ "accent": "#3b82f6",
+ "accent2": "#a855f7",
+ "fps": 30,
+ "transition": 8,
+ "durationInFrames": 736,
+ "voiceVolume": 0.75,
+ "music": "generated/004-espacio/music.wav",
+ "scenes": [
+  {
+   "type": "hook",
+   "durationInFrames": 112,
+   "emoji": "🌌",
+   "kicker": "3 datos del",
+   "title": "espacio",
+   "voice": {
+    "src": "generated/004-espacio/hook.wav",
+    "from": 3,
+    "durationInFrames": 102,
+    "words": [
+     {
+      "text": "Estas",
+      "start": 4,
+      "end": 13
+     },
+     {
+      "text": "tres",
+      "start": 13,
+      "end": 20
+     },
+     {
+      "text": "cosas",
+      "start": 20,
+      "end": 29
+     },
+     {
+      "text": "del",
+      "start": 29,
+      "end": 35
+     },
+     {
+      "text": "espacio",
+      "start": 35,
+      "end": 48
+     },
+     {
+      "text": "suenan",
+      "start": 48,
+      "end": 59
+     },
+     {
+      "text": "falsas,",
+      "start": 59,
+      "end": 70
+     },
+     {
+      "text": "pero",
+      "start": 75,
+      "end": 82
+     },
+     {
+      "text": "son",
+      "start": 82,
+      "end": 87
+     },
+     {
+      "text": "reales.",
+      "start": 87,
+      "end": 97
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "n": 1,
+   "durationInFrames": 198,
+   "emoji": "🌕",
+   "headline": [
+    {
+     "text": "La",
+     "start": 8,
+     "end": 12
+    },
+    {
+     "text": "Luna",
+     "start": 12,
+     "end": 20
+    },
+    {
+     "text": "se",
+     "start": 20,
+     "end": 23
+    },
+    {
+     "text": "aleja",
+     "start": 23,
+     "end": 33
+    },
+    {
+     "text": "de",
+     "start": 33,
+     "end": 37
+    },
+    {
+     "text": "la",
+     "start": 37,
+     "end": 41
+    },
+    {
+     "text": "Tierra",
+     "start": 41,
+     "end": 50
+    }
+   ],
+   "detail": [
+    {
+     "text": "Unos",
+     "start": 61,
+     "end": 69
+    },
+    {
+     "text": "3,8",
+     "start": 69,
+     "end": 91
+    },
+    {
+     "text": "cm",
+     "start": 91,
+     "end": 111
+    },
+    {
+     "text": "cada",
+     "start": 111,
+     "end": 118
+    },
+    {
+     "text": "año,",
+     "start": 118,
+     "end": 124
+    },
+    {
+     "text": "más",
+     "start": 129,
+     "end": 134
+    },
+    {
+     "text": "o",
+     "start": 134,
+     "end": 136
+    },
+    {
+     "text": "menos",
+     "start": 136,
+     "end": 145
+    },
+    {
+     "text": "lo",
+     "start": 145,
+     "end": 149
+    },
+    {
+     "text": "que",
+     "start": 149,
+     "end": 153
+    },
+    {
+     "text": "te",
+     "start": 153,
+     "end": 156
+    },
+    {
+     "text": "crecen",
+     "start": 156,
+     "end": 167
+    },
+    {
+     "text": "las",
+     "start": 167,
+     "end": 173
+    },
+    {
+     "text": "uñas.",
+     "start": 173,
+     "end": 180
+    }
+   ],
+   "detailFrom": 60,
+   "voices": [
+    {
+     "src": "generated/004-espacio/f1a.wav",
+     "from": 7,
+     "durationInFrames": 49,
+     "words": [
+      {
+       "text": "La",
+       "start": 8,
+       "end": 12
+      },
+      {
+       "text": "Luna",
+       "start": 12,
+       "end": 20
+      },
+      {
+       "text": "se",
+       "start": 20,
+       "end": 23
+      },
+      {
+       "text": "aleja",
+       "start": 23,
+       "end": 33
+      },
+      {
+       "text": "de",
+       "start": 33,
+       "end": 37
+      },
+      {
+       "text": "la",
+       "start": 37,
+       "end": 41
+      },
+      {
+       "text": "Tierra",
+       "start": 41,
+       "end": 50
+      }
+     ]
+    },
+    {
+     "src": "generated/004-espacio/f1b.wav",
+     "from": 60,
+     "durationInFrames": 127,
+     "words": [
+      {
+       "text": "Unos",
+       "start": 61,
+       "end": 69
+      },
+      {
+       "text": "3,8",
+       "start": 69,
+       "end": 91
+      },
+      {
+       "text": "centímetros",
+       "start": 91,
+       "end": 111
+      },
+      {
+       "text": "cada",
+       "start": 111,
+       "end": 118
+      },
+      {
+       "text": "año,",
+       "start": 118,
+       "end": 124
+      },
+      {
+       "text": "más",
+       "start": 129,
+       "end": 134
+      },
+      {
+       "text": "o",
+       "start": 134,
+       "end": 136
+      },
+      {
+       "text": "menos",
+       "start": 136,
+       "end": 145
+      },
+      {
+       "text": "lo",
+       "start": 145,
+       "end": 149
+      },
+      {
+       "text": "que",
+       "start": 149,
+       "end": 153
+      },
+      {
+       "text": "te",
+       "start": 153,
+       "end": 156
+      },
+      {
+       "text": "crecen",
+       "start": 156,
+       "end": 167
+      },
+      {
+       "text": "las",
+       "start": 167,
+       "end": 173
+      },
+      {
+       "text": "uñas.",
+       "start": 173,
+       "end": 180
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "n": 2,
+   "durationInFrames": 183,
+   "emoji": "🪐",
+   "headline": [
+    {
+     "text": "Saturno",
+     "start": 7,
+     "end": 19
+    },
+    {
+     "text": "flotaría",
+     "start": 19,
+     "end": 35
+    },
+    {
+     "text": "en",
+     "start": 35,
+     "end": 39
+    },
+    {
+     "text": "el",
+     "start": 39,
+     "end": 42
+    },
+    {
+     "text": "agua",
+     "start": 42,
+     "end": 49
+    }
+   ],
+   "detail": [
+    {
+     "text": "Es",
+     "start": 59,
+     "end": 63
+    },
+    {
+     "text": "menos",
+     "start": 63,
+     "end": 73
+    },
+    {
+     "text": "denso",
+     "start": 73,
+     "end": 84
+    },
+    {
+     "text": "que",
+     "start": 84,
+     "end": 88
+    },
+    {
+     "text": "el",
+     "start": 88,
+     "end": 92
+    },
+    {
+     "text": "agua.",
+     "start": 92,
+     "end": 100
+    },
+    {
+     "text": "Eso",
+     "start": 100,
+     "end": 106
+    },
+    {
+     "text": "sí,",
+     "start": 106,
+     "end": 110
+    },
+    {
+     "text": "haría",
+     "start": 110,
+     "end": 121
+    },
+    {
+     "text": "falta",
+     "start": 121,
+     "end": 131
+    },
+    {
+     "text": "una",
+     "start": 131,
+     "end": 137
+    },
+    {
+     "text": "bañera",
+     "start": 137,
+     "end": 149
+    },
+    {
+     "text": "gigante.",
+     "start": 149,
+     "end": 164
+    }
+   ],
+   "detailFrom": 58,
+   "voices": [
+    {
+     "src": "generated/004-espacio/f2a.wav",
+     "from": 7,
+     "durationInFrames": 47,
+     "words": [
+      {
+       "text": "Saturno",
+       "start": 7,
+       "end": 19
+      },
+      {
+       "text": "flotaría",
+       "start": 19,
+       "end": 35
+      },
+      {
+       "text": "en",
+       "start": 35,
+       "end": 39
+      },
+      {
+       "text": "el",
+       "start": 39,
+       "end": 42
+      },
+      {
+       "text": "agua",
+       "start": 42,
+       "end": 49
+      }
+     ]
+    },
+    {
+     "src": "generated/004-espacio/f2b.wav",
+     "from": 58,
+     "durationInFrames": 114,
+     "words": [
+      {
+       "text": "Es",
+       "start": 59,
+       "end": 63
+      },
+      {
+       "text": "menos",
+       "start": 63,
+       "end": 73
+      },
+      {
+       "text": "denso",
+       "start": 73,
+       "end": 84
+      },
+      {
+       "text": "que",
+       "start": 84,
+       "end": 88
+      },
+      {
+       "text": "el",
+       "start": 88,
+       "end": 92
+      },
+      {
+       "text": "agua.",
+       "start": 92,
+       "end": 100
+      },
+      {
+       "text": "Eso",
+       "start": 100,
+       "end": 106
+      },
+      {
+       "text": "sí,",
+       "start": 106,
+       "end": 110
+      },
+      {
+       "text": "haría",
+       "start": 110,
+       "end": 121
+      },
+      {
+       "text": "falta",
+       "start": 121,
+       "end": 131
+      },
+      {
+       "text": "una",
+       "start": 131,
+       "end": 137
+      },
+      {
+       "text": "bañera",
+       "start": 137,
+       "end": 149
+      },
+      {
+       "text": "gigante.",
+       "start": 149,
+       "end": 164
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "n": 3,
+   "durationInFrames": 155,
+   "emoji": "👣",
+   "headline": [
+    {
+     "text": "Las",
+     "start": 8,
+     "end": 13
+    },
+    {
+     "text": "huellas",
+     "start": 13,
+     "end": 21
+    },
+    {
+     "text": "de",
+     "start": 21,
+     "end": 24
+    },
+    {
+     "text": "la",
+     "start": 24,
+     "end": 28
+    },
+    {
+     "text": "Luna",
+     "start": 28,
+     "end": 34
+    },
+    {
+     "text": "durarán",
+     "start": 34,
+     "end": 46
+    },
+    {
+     "text": "millones",
+     "start": 46,
+     "end": 58
+    },
+    {
+     "text": "de",
+     "start": 58,
+     "end": 61
+    },
+    {
+     "text": "años",
+     "start": 61,
+     "end": 68
+    }
+   ],
+   "detail": [
+    {
+     "text": "Allí",
+     "start": 81,
+     "end": 87
+    },
+    {
+     "text": "no",
+     "start": 87,
+     "end": 91
+    },
+    {
+     "text": "hay",
+     "start": 91,
+     "end": 95
+    },
+    {
+     "text": "viento",
+     "start": 95,
+     "end": 106
+    },
+    {
+     "text": "ni",
+     "start": 106,
+     "end": 110
+    },
+    {
+     "text": "lluvia",
+     "start": 110,
+     "end": 120
+    },
+    {
+     "text": "que",
+     "start": 120,
+     "end": 124
+    },
+    {
+     "text": "las",
+     "start": 124,
+     "end": 129
+    },
+    {
+     "text": "borre.",
+     "start": 129,
+     "end": 137
+    }
+   ],
+   "detailFrom": 81,
+   "voices": [
+    {
+     "src": "generated/004-espacio/f3a.wav",
+     "from": 7,
+     "durationInFrames": 70,
+     "words": [
+      {
+       "text": "Las",
+       "start": 8,
+       "end": 13
+      },
+      {
+       "text": "huellas",
+       "start": 13,
+       "end": 21
+      },
+      {
+       "text": "de",
+       "start": 21,
+       "end": 24
+      },
+      {
+       "text": "la",
+       "start": 24,
+       "end": 28
+      },
+      {
+       "text": "Luna",
+       "start": 28,
+       "end": 34
+      },
+      {
+       "text": "durarán",
+       "start": 34,
+       "end": 46
+      },
+      {
+       "text": "millones",
+       "start": 46,
+       "end": 58
+      },
+      {
+       "text": "de",
+       "start": 58,
+       "end": 61
+      },
+      {
+       "text": "años",
+       "start": 61,
+       "end": 68
+      }
+     ]
+    },
+    {
+     "src": "generated/004-espacio/f3b.wav",
+     "from": 81,
+     "durationInFrames": 63,
+     "words": [
+      {
+       "text": "Allí",
+       "start": 81,
+       "end": 87
+      },
+      {
+       "text": "no",
+       "start": 87,
+       "end": 91
+      },
+      {
+       "text": "hay",
+       "start": 91,
+       "end": 95
+      },
+      {
+       "text": "viento",
+       "start": 95,
+       "end": 106
+      },
+      {
+       "text": "ni",
+       "start": 106,
+       "end": 110
+      },
+      {
+       "text": "lluvia",
+       "start": 110,
+       "end": 120
+      },
+      {
+       "text": "que",
+       "start": 120,
+       "end": 124
+      },
+      {
+       "text": "las",
+       "start": 124,
+       "end": 129
+      },
+      {
+       "text": "borre.",
+       "start": 129,
+       "end": 137
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "durationInFrames": 120,
+   "question": "¿Cuál no sabías?",
+   "voice": {
+    "src": "generated/004-espacio/cta.wav",
+    "from": 3,
+    "durationInFrames": 88,
+    "words": [
+     {
+      "text": "¿Cuál",
+      "start": 4,
+      "end": 11
+     },
+     {
+      "text": "no",
+      "start": 11,
+      "end": 15
+     },
+     {
+      "text": "sabías?",
+      "start": 15,
+      "end": 27
+     },
+     {
+      "text": "Comenta",
+      "start": 34,
+      "end": 48
+     },
+     {
+      "text": "y",
+      "start": 48,
+      "end": 50
+     },
+     {
+      "text": "suscríbete",
+      "start": 50,
+      "end": 70
+     },
+     {
+      "text": "para",
+      "start": 70,
+      "end": 79
+     },
+     {
+      "text": "más.",
+      "start": 79,
+      "end": 85
+     }
+    ]
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "src": "generated/sfx/whoosh.wav",
+   "from": 96,
+   "volume": 0.35
+  },
+  {
+   "src": "generated/sfx/whoosh.wav",
+   "from": 286,
+   "volume": 0.35
+  },
+  {
+   "src": "generated/sfx/whoosh.wav",
+   "from": 461,
+   "volume": 0.35
+  },
+  {
+   "src": "generated/sfx/whoosh.wav",
+   "from": 608,
+   "volume": 0.35
+  },
+  {
+   "src": "generated/sfx/boom.wav",
+   "from": 0,
+   "volume": 0.5
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 107,
+   "volume": 0.5
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 164,
+   "volume": 0.3
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 297,
+   "volume": 0.5
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 352,
+   "volume": 0.3
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 472,
+   "volume": 0.5
+  },
+  {
+   "src": "generated/sfx/pop.wav",
+   "from": 550,
+   "volume": 0.3
+  },
+  {
+   "src": "generated/sfx/riser.wav",
+   "from": 592,
+   "volume": 0.25
+  },
+  {
+   "src": "generated/sfx/ding.wav",
+   "from": 636,
+   "volume": 0.45
+  }
+ ]
+}

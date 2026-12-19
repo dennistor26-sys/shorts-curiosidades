@@ -1,0 +1,54 @@
+{
+  "id": "004-espacio",
+  "accent": "#3b82f6",
+  "accent2": "#a855f7",
+  "hook": {
+    "emoji": "🌌",
+    "kicker": "3 datos del",
+    "title": "espacio",
+    "say": "Estas tres cosas del espacio suenan falsas, pero son reales."
+  },
+  "facts": [
+    {
+      "emoji": "🌕",
+      "headline": "La Luna se aleja de la Tierra",
+      "detail": "Unos 3,8 cm cada año, más o menos lo que te crecen las uñas.",
+      "sayDetail": "Unos 3,8 centímetros cada año, más o menos lo que te crecen las uñas."
+    },
+    {
+      "emoji": "🪐",
+      "headline": "Saturno flotaría en el agua",
+      "detail": "Es menos denso que el agua. Eso sí, haría falta una bañera gigante."
+    },
+    {
+      "emoji": "👣",
+      "headline": "Las huellas de la Luna durarán millones de años",
+      "detail": "Allí no hay viento ni lluvia que las borre."
+    }
+  ],
+  "cta": {
+    "question": "¿Cuál no sabías?",
+    "say": "¿Cuál no sabías? Comenta y suscríbete para más."
+  },
+  "youtube": {
+    "title": "3 datos del espacio que suenan falsos 🌌 #shorts",
+    "description": "¿Sabías que la Luna se aleja de la Tierra cada año? 🌕 Tres datos del espacio que suenan falsos, pero son reales.\n\n¿Cuál no sabías? Déjalo en los comentarios 👇\nSuscríbete para una curiosidad nueva cada día.\n\n#shorts #curiosidades #espacio #luna #datoscuriosos",
+    "tags": [
+      "curiosidades",
+      "datos curiosos",
+      "espacio",
+      "Luna",
+      "Saturno",
+      "astronomía",
+      "shorts"
+    ]
+  },
+  "sources": [
+    "https://science.nasa.gov/moon/facts/",
+    "https://science.nasa.gov/saturn/facts/",
+    "https://www.nasa.gov/history/apollo-11-mission-overview/"
+  ],
+  "status": "scheduled",
+  "publishAt": "2026-12-19T12:00:00-05:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=9052212&openWithPostUuid=8622056601521111795"
+}

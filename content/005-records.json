@@ -1,0 +1,55 @@
+{
+  "id": "005-records",
+  "accent": "#f97316",
+  "accent2": "#facc15",
+  "hook": {
+    "emoji": "🏆",
+    "kicker": "3 récords",
+    "title": "de la naturaleza",
+    "say": "Tres récords de la naturaleza que parecen imposibles."
+  },
+  "facts": [
+    {
+      "emoji": "🦅",
+      "headline": "El halcón peregrino supera los 300 km/h",
+      "detail": "Lo consigue en picado al cazar. Es el animal más rápido del planeta.",
+      "sayHeadline": "El halcón peregrino supera los 300 kilómetros por hora."
+    },
+    {
+      "emoji": "🐆",
+      "headline": "El guepardo pasa de los 100 km/h",
+      "detail": "Pero solo aguanta esa velocidad unos segundos antes de agotarse.",
+      "sayHeadline": "El guepardo pasa de los 100 kilómetros por hora."
+    },
+    {
+      "emoji": "🌲",
+      "headline": "El árbol más alto mide unos 116 metros",
+      "detail": "Es una secuoya roja de California llamada Hyperion. Su ubicación exacta es secreta."
+    }
+  ],
+  "cta": {
+    "question": "¿Cuál te impresionó más?",
+    "say": "¿Cuál te impresionó más? Comenta y suscríbete para más."
+  },
+  "youtube": {
+    "title": "3 récords de la naturaleza que parecen imposibles 🏆 #shorts",
+    "description": "¿Sabías que el halcón peregrino supera los 300 km/h? 🦅 Tres récords de la naturaleza que parecen imposibles.\n\n¿Cuál te impresionó más? Cuéntamelo en los comentarios 👇\nSuscríbete para una curiosidad nueva cada día.\n\n#shorts #curiosidades #récords #animales #naturaleza",
+    "tags": [
+      "curiosidades",
+      "datos curiosos",
+      "récords",
+      "halcón peregrino",
+      "guepardo",
+      "secuoya",
+      "shorts"
+    ]
+  },
+  "sources": [
+    "https://www.allaboutbirds.org/guide/Peregrine_Falcon/",
+    "https://www.nationalgeographic.com/animals/mammals/facts/cheetah",
+    "https://www.nps.gov/redw/learn/nature/coast-redwoods.htm"
+  ],
+  "status": "scheduled",
+  "publishAt": "2026-12-19T19:00:00-05:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=9052212&openWithPostUuid=2442647225195447387"
+}
